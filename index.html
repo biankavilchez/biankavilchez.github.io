@@ -586,6 +586,7 @@ p,figcaption,.copy{text-wrap:pretty}
  var det=['imbrikacion','abruta','lasst','tres-musas','kathy-van-zeeland','siglo-de-voces','sonido','yareta','patrimonios','estilismo','spiro','moldes-tecnica-mixta','lampara'];
  var views=['proyectos','sobre-mi','habilidades'].concat(det),links=document.querySelectorAll('nav a'),prev='',saved=0;
  function eager(id){var v=document.getElementById(id);if(!v)return;[].forEach.call(v.querySelectorAll('img[loading=lazy]'),function(i){i.loading='eager'})}
+ window.addEventListener('load',function(){var q=views.slice(),k=0;(function next(){if(k>=q.length)return;eager(q[k++]);setTimeout(next,700)})()});
  document.addEventListener('pointerdown',function(e){var l=e.target.closest&&e.target.closest('.lk');if(l)eager((l.getAttribute('href')||'').slice(1))},{passive:true});
  function show(){
   var h=(location.hash||'').slice(1);if(views.indexOf(h)<0)h='proyectos';
