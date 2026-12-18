@@ -35,7 +35,8 @@ figcaption{font-size:11px;text-align:right;margin-top:6px}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .r23{aspect-ratio:2/3}.r34{aspect-ratio:3/4}.r45{aspect-ratio:4/5}.r43{aspect-ratio:8/7}.r11{aspect-ratio:1}.r17{aspect-ratio:17/10}.r56{aspect-ratio:5/6}.r32{aspect-ratio:3/2}
 .hero .frase{font-style:italic;font-weight:300;font-size:clamp(15px,1.55vw,22px);line-height:1.75;letter-spacing:.005em;max-width:30ch;margin-top:26px}
-.hero .hq{background:transparent;display:flex;align-items:center;justify-content:center;padding:0 12%}.hero .hq q{quotes:'“' '”' '“' '”';font-style:italic;font-weight:300;font-size:clamp(16px,1.8vw,26px);line-height:1.7;letter-spacing:.005em;text-align:center;max-width:26ch}.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--g);align-items:center;padding:clamp(20px,5vw,60px) 0 clamp(60px,9vw,110px)}
+.hero .hi{font-size:12px;line-height:1.7;max-width:48ch}.hero .hi p{margin:0 0 28px}.hero .hi h2{font-size:9px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#777;margin:0 0 10px}.hero .hi ul{list-style:none;margin:0;padding:0}.hero .hi li{margin:0 0 8px}
+.hero .hq{background:transparent;display:flex;align-items:center;justify-content:center;padding:0 8% 0 12%}.hero .hq q{quotes:'“' '”' '“' '”';font-style:italic;font-weight:300;font-size:clamp(16px,1.8vw,26px);line-height:1.7;letter-spacing:.005em;text-align:center;max-width:26ch}.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--g);align-items:center;padding:clamp(20px,5vw,60px) 0 clamp(60px,9vw,110px)}
 .duo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--g);align-items:end;max-width:760px}
 .duo .side{display:flex;flex-direction:column;gap:clamp(28px,5vw,64px);align-self:stretch;justify-content:space-between}
 .duo .side figure{width:82%}
@@ -117,7 +118,7 @@ p,figcaption,.copy{text-wrap:pretty}
  .pj .rs2{grid-template-columns:1fr;gap:12px}
  .pj .lc .cred,.pj .rc .cred{margin-top:12px;padding-top:0}
  .hint{margin-top:-24px}
- .hero>div:first-child{display:contents}.hero{row-gap:0}.hero h1+p{margin-top:6px}.hero .hq{order:2;aspect-ratio:auto;padding:104px 4% 88px}.hero .hq q{font-size:16px;line-height:1.75;max-width:none;text-wrap:balance}.contact.hc{position:static;order:3;margin-top:8px}
+ .hero>div:first-child{display:contents}.hero{row-gap:0}.hero h1+p{margin-top:6px}.hero .hq{order:2;aspect-ratio:auto;padding:72px 0 64px;justify-content:flex-start}.hero .hq q{font-size:16px;line-height:1.75;max-width:none;text-wrap:balance}.contact.hc{position:static;order:3;margin-top:8px}
 }
 </style>
 </head>
@@ -132,7 +133,7 @@ p,figcaption,.copy{text-wrap:pretty}
 <div class="view" id="proyectos">
  <div class="hero">
   <div><h1>BIANKA VILCHEZ</h1><p>Portafolio Diseño integral</p><div class="contact hc">Celular: <a href="tel:+56976934846">+569 76934846</a><br>Correo: <a href="mailto:Bianka.vilchez@mail.udp.cl">Bianka.vilchez@mail.udp.cl</a><br>Instagram: <a href="https://instagram.com/biannkka_" target="_blank" rel="noopener">@biannkka_</a></div></div>
-  <div class="im r43 hq"><q>El valor del diseño está en lo que descubrimos y construimos mientras lo hacemos.</q></div>
+  <div class="im r43 hq"><div class="hi"><p>Ayudante de taller de primer año</p><h2>Premios y presentaciones</h2><ul><li>Presentado en el Desfile de Diseño Sustentable FIDA 2025</li><li>Museo de la Memoria y los Derechos Humanos</li><li>Ganador del Premio Chile Diseño en la categoría Diseño de espacio</li></ul></div></div>
  </div>
 
  <section>
@@ -582,7 +583,7 @@ p,figcaption,.copy{text-wrap:pretty}
 <input type="file" id="pick" accept="image/*" hidden>
 <script>
 (function(){
- (function(){document.querySelectorAll('p,figcaption,.cred').forEach(function(e){if(e.children.length&&!e.querySelector('br'))return;var n=[].slice.call(e.childNodes);n.forEach(function(t){if(t.nodeType!==3)return;var v=t.nodeValue,m=v.match(/^([\s\S]*\S)\s+(\S+\s*)$/);if(m&&(m[1].match(/\s/g)||[]).length>=2&&(!t.nextSibling||t.nextSibling.nodeName==='BR'||t.nextSibling.nodeType!==1)){var h=m[1],tl=m[2],m2=h.match(/^([\s\S]*\S)\s+(\S+)$/);if(tl.length<=5&&m2&&(m2[1].match(/\s/g)||[]).length>=1){h=m2[1];tl=m2[2]+' '+tl}t.nodeValue=h+' '+tl}})})})();
+ (function(){document.querySelectorAll('p,figcaption,.cred,.hi li').forEach(function(e){if(e.children.length&&!e.querySelector('br'))return;var n=[].slice.call(e.childNodes);n.forEach(function(t){if(t.nodeType!==3)return;var v=t.nodeValue,m=v.match(/^([\s\S]*\S)\s+(\S+\s*)$/);if(m&&(m[1].match(/\s/g)||[]).length>=2&&(!t.nextSibling||t.nextSibling.nodeName==='BR'||t.nextSibling.nodeType!==1)){var h=m[1],tl=m[2],m2=h.match(/^([\s\S]*\S)\s+(\S+)$/);if(tl.length<=5&&m2&&(m2[1].match(/\s/g)||[]).length>=1){h=m2[1];tl=m2[2]+' '+tl}t.nodeValue=h+' '+tl}})})})();
  var det=['imbrikacion','abruta','lasst','tres-musas','kathy-van-zeeland','siglo-de-voces','sonido','yareta','patrimonios','estilismo','spiro','moldes-tecnica-mixta','lampara'];
  var views=['proyectos','sobre-mi','habilidades'].concat(det),links=document.querySelectorAll('nav a'),prev='',saved=0;
  function eager(id){var v=document.getElementById(id);if(!v)return;[].forEach.call(v.querySelectorAll('img[loading=lazy]'),function(i){i.loading='eager'})}
