@@ -116,7 +116,7 @@ p,figcaption,.copy{text-wrap:pretty}
  .pj .rs2{grid-template-columns:1fr;gap:12px}
  .pj .lc .cred,.pj .rc .cred{margin-top:12px;padding-top:0}
  .hint{margin-top:-24px}
- .hero>div:first-child{display:contents}.hero{row-gap:20px}.hero .hq{order:2;aspect-ratio:auto;padding:28px 6% 12px}.contact.hc{position:static;order:3;margin-top:8px}
+ .hero>div:first-child{display:contents}.hero{row-gap:0}.hero h1+p{margin-top:6px}.hero .hq{order:2;aspect-ratio:auto;padding:64px 4% 44px}.hero .hq q{font-size:20px;line-height:1.75;max-width:none}.contact.hc{position:static;order:3;margin-top:8px}
 }
 </style>
 </head>
@@ -584,9 +584,12 @@ p,figcaption,.copy{text-wrap:pretty}
  (function(){document.querySelectorAll('p,figcaption,.cred').forEach(function(e){if(e.children.length&&!e.querySelector('br'))return;var n=[].slice.call(e.childNodes);n.forEach(function(t){if(t.nodeType!==3)return;var v=t.nodeValue,m=v.match(/^([\s\S]*\S)\s+(\S+\s*)$/);if(m&&(m[1].match(/\s/g)||[]).length>=2&&(!t.nextSibling||t.nextSibling.nodeName==='BR'||t.nextSibling.nodeType!==1)){var h=m[1],tl=m[2],m2=h.match(/^([\s\S]*\S)\s+(\S+)$/);if(tl.length<=5&&m2&&(m2[1].match(/\s/g)||[]).length>=1){h=m2[1];tl=m2[2]+' '+tl}t.nodeValue=h+' '+tl}})})})();
  var det=['imbrikacion','abruta','lasst','tres-musas','kathy-van-zeeland','siglo-de-voces','sonido','yareta','patrimonios','estilismo','spiro','moldes-tecnica-mixta','lampara'];
  var views=['proyectos','sobre-mi','habilidades'].concat(det),links=document.querySelectorAll('nav a'),prev='',saved=0;
+ function eager(id){var v=document.getElementById(id);if(!v)return;[].forEach.call(v.querySelectorAll('img[loading=lazy]'),function(i){i.loading='eager'})}
+ document.addEventListener('pointerdown',function(e){var l=e.target.closest&&e.target.closest('.lk');if(l)eager((l.getAttribute('href')||'').slice(1))},{passive:true});
  function show(){
   var h=(location.hash||'').slice(1);if(views.indexOf(h)<0)h='proyectos';
   views.forEach(function(v){document.getElementById(v).classList.toggle('on',v===h)});
+  eager(h);
   links.forEach(function(a){if(a.dataset.v===(det.indexOf(h)>-1?'proyectos':h))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   window.scrollTo(0,(h==='proyectos'&&det.indexOf(prev)>-1)?saved:0);prev=h;
  }
