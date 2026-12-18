@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bianka Vilchez · Portafolio Diseño integral</title>
+<meta name="claude:search" content="Portafolio web de una estudiante de diseño integral. Vistas: proyectos (moda, visual merchandising, interacción digital, diseño industrial), sobre mí con contacto y habilidades por categoría. Fondo blanco, texto negro, galería minimalista con pies de foto y páginas de detalle de cada proyecto.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400&display=swap">
+<style>
+:root{color-scheme:light;--g:clamp(14px,2.2vw,28px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000;font:300 13px/1.65 Sora,"Helvetica Neue",Arial,sans-serif}
+header{display:flex;justify-content:flex-end;gap:clamp(56px,9vw,130px);padding:22px clamp(20px,5vw,64px)}
+nav{display:flex;gap:clamp(22px,3.4vw,52px)}
+nav a{color:#777;text-decoration:none;font-size:10px;letter-spacing:.12em}
+nav a:hover,nav a:focus-visible,nav a[aria-current="page"]{color:#000}
+nav a:focus-visible{outline:2px solid #000;outline-offset:4px}
+main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,64px) 96px}
+.view{display:none}.view.on{display:block}
+h1{font-weight:400;font-size:clamp(24px,3vw,34px);letter-spacing:.05em;margin:0;line-height:1.15}
+h1+p{margin:6px 0 0;font-size:11px}
+h2{font-weight:400;font-size:12px;margin:0 0 14px}
+section{margin:0 0 clamp(70px,11vw,130px)}
+.copy{font-size:12px;line-height:1.7;margin:0;max-width:36ch}
+figure{margin:0;min-width:0}
+figcaption{font-size:11px;text-align:right;margin-top:6px}
+.ph{display:block;width:100%;border:0;padding:0;cursor:pointer;position:relative;overflow:hidden;background:#ececec;color:#000;font:inherit;font-size:11px}
+.ph span{position:absolute;inset:auto 0 10px;text-align:center}
+.im{display:block;position:relative;overflow:hidden;background:#ececec;color:#000;font-size:11px;cursor:pointer}.im span{position:absolute;inset:auto 0 10px;text-align:center}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.im img~span{display:none}
+.im.fit{background:#fff}.im.fit img{object-fit:contain}
+.mold .r2{grid-row:2}
+.ph:focus-visible{outline:2px solid #000;outline-offset:3px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.r23{aspect-ratio:2/3}.r34{aspect-ratio:3/4}.r45{aspect-ratio:4/5}.r43{aspect-ratio:8/7}.r11{aspect-ratio:1}.r17{aspect-ratio:17/10}.r56{aspect-ratio:5/6}.r32{aspect-ratio:3/2}
+.hero .frase{font-style:italic;font-weight:300;font-size:clamp(15px,1.55vw,22px);line-height:1.75;letter-spacing:.005em;max-width:30ch;margin-top:26px}
+.hero .hq{background:transparent;display:flex;align-items:center;justify-content:center;padding:0 12%}.hero .hq q{quotes:'“' '”' '“' '”';font-style:italic;font-weight:300;font-size:clamp(16px,1.8vw,26px);line-height:1.7;letter-spacing:.005em;text-align:center;max-width:26ch}.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:var(--g);align-items:center;padding:clamp(20px,5vw,60px) 0 clamp(60px,9vw,110px)}
+.duo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--g);align-items:end;max-width:760px}
+.duo .side{display:flex;flex-direction:column;gap:clamp(28px,5vw,64px);align-self:stretch;justify-content:space-between}
+.duo .side figure{width:82%}
+.trio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);align-items:start}
+.trio .copy{align-self:start}
+.wide{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,1fr);gap:var(--g);align-items:center}
+.mold{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);align-items:start}
+.mold .copy{grid-column:1;grid-row:1;align-self:start}
+.mold .stk{grid-column:4;grid-row:1/span 2;display:flex;flex-direction:column;gap:var(--g)}
+.mold .c2-4{grid-column:2/5}
+.mold .c2{grid-column:2}.mold .c3-4{grid-column:3/5}.mold .c4{grid-column:4}.mold .c2-3{grid-column:2/4}.mold .r1{grid-row:1}.mold .c3{grid-column:3}
+.hint{font-size:11px;margin:-48px 0 48px}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,56px);padding-top:30px;align-items:start}
+p,figcaption,.copy{text-wrap:pretty}
+.about p{font-size:12px;line-height:1.7;max-width:52ch;margin:0 0 1em}
+.contact{margin-top:32px;font-size:10px;line-height:1.8;letter-spacing:.03em}.contact h2{font-size:9px;margin-bottom:8px}.contact a{color:inherit}.contact.hc{margin-top:100px;font-size:9px;position:absolute}
+.skills{padding-top:30px;display:grid;gap:40px}
+.skills h3{font-weight:400;font-size:12px;letter-spacing:.03em;text-transform:uppercase;margin:0 0 12px}
+.skills ul{list-style:none;margin:0;padding:0;font-size:13px}
+.lk{display:block;color:inherit;text-decoration:none}
+.lk:hover .im{background:#e0e0e0}.lk:hover+figcaption{text-decoration:underline}
+.lk:focus-visible{outline:2px solid #000;outline-offset:3px}
+.view.on{animation:fade .45s ease}@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.view.on{animation:none}}
+.back{display:inline-block;margin:6px 0 30px;font-size:10px;letter-spacing:.12em;color:#777;text-decoration:none}
+.back:hover,.back:focus-visible{color:#000}
+.pj{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.pj .lc{display:flex;flex-direction:column;align-items:flex-start}
+.pj .cred{margin-top:18px;font-size:9px;line-height:1.6}
+.pj h1{font-size:12px;font-weight:300;font-style:italic;letter-spacing:0;margin:0 0 28px}
+.pj h1+p{margin:0;font-size:12px}
+.pj .copy{max-width:52ch}
+.pj .copy+.copy{margin-top:1em}
+.pj h2.sub{font-size:12px;font-weight:300;font-style:italic;letter-spacing:0;margin:28px 0 10px}
+.pj h1+h2.sub{margin-top:0}
+.pj .lc .blk,.pj .lc .row3{align-self:stretch;width:100%}
+.pj .blk.a{aspect-ratio:1.97;margin:36px 0 clamp(28px,5vw,64px)}
+.pj .blk.b{aspect-ratio:1.655;margin:0 0 36px}
+.pj .lc .cred{margin-top:auto;padding-top:24px}
+.pj .rc{display:flex;flex-direction:column;gap:clamp(28px,3.5vw,48px);min-width:0}
+.pj .rc .blk.c{aspect-ratio:.613}
+.pj .rc .blk.d{aspect-ratio:1.228}
+.pj .row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g);margin:36px 0 36px}
+.pj .row3 .im{aspect-ratio:2/3}
+.pj .row3.mg{margin:28px 0 36px}.pj .row3.mg .im{aspect-ratio:.707}.pj .row3.mg .im.lm{background:#fff}.pj .row3.mg .im.lm img{object-fit:contain}.pj .rc .blk.mc{aspect-ratio:1.5}.pj .rc .blk.mp{aspect-ratio:.75}
+.pj .rs{display:flex;gap:12px;align-self:stretch;width:100%;margin:0 0 12px}.pj .rs:first-of-type{margin-top:32px}.pj .rs .im{width:0;min-width:0}.pj .rg{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-self:stretch;width:100%}.pj .rg .im{aspect-ratio:1.694}.pj .row3.kv{margin:12px 0 0}.pj .row3.kv .im{aspect-ratio:.937}.pj .blk.kh{aspect-ratio:1.85;margin-top:32px}.pj .rc .blk.kb{aspect-ratio:.892}.pj .rc .blk.kd{aspect-ratio:.936;margin-top:-20px}.pj .blk.ti{aspect-ratio:1.928;margin:32px 0 0}.pj .blk.tb{aspect-ratio:2.837;margin:16px 0 0}.pj .tm{display:grid;grid-template-columns:275fr 250fr 252fr;gap:12px;margin:16px 0 0;align-self:stretch;width:100%}.pj .tm .c2{display:flex;flex-direction:column;gap:12px;min-width:0}.pj .tm .im.s{aspect-ratio:auto;height:100%;min-height:0}.pj .tm .im.m1{aspect-ratio:1.832}.pj .tm .im.m2{aspect-ratio:1.451}.pj .rc .blk.tl{aspect-ratio:.75}.pj .rs2{display:grid;grid-template-columns:1.41fr 1.354fr;gap:12px;align-self:stretch;width:100%;margin:32px 0 12px}.pj .rs2 .rs{margin:0!important}.pj .rs.g0{gap:0}.pj .rs.g24{gap:24px}.pj .rs.m24{margin-bottom:24px}.pj .rs.mt0{margin-top:0!important}.pj.est2{margin-top:clamp(90px,12vw,170px)}.pj .rs.m48{margin-bottom:48px}.pj .rc.sv-col{gap:12px}.pj .rc .blk.sv{aspect-ratio:1.5}.pj .rc.sv-col .cred{margin-top:6px}
+.pj .blk.wl{aspect-ratio:2.93;margin:0 0 36px}
+.pj .blk.cr{aspect-ratio:1.78;margin:0 0 36px}
+.pj .rc .blk.pr{aspect-ratio:.646}
+.pj .rc .blk.pg{aspect-ratio:1.333}
+.pj .rc .cred{margin-top:calc(14px - clamp(28px,3.5vw,48px));padding-top:0}
+.pj .pair{display:grid;grid-template-columns:1.19fr 1fr;aspect-ratio:2.01;margin:0 0 36px;align-self:stretch;width:100%}
+.pj .pair .im{height:100%;min-height:0}
+.pj .pair .im:first-child img{object-position:12% 50%}
+.pj .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pj .tiles .im{aspect-ratio:1.18}
+.pj .row3.l .im{aspect-ratio:.64}
+.pj .row3.l2{margin-top:0}
+.pj .row3.l2 .im{aspect-ratio:.77}
+.pj .blk.sg{aspect-ratio:1.09;margin:0 0 36px}
+.pj .rc .blk.sp{aspect-ratio:.75}
+.pj .rc .blk.lp{aspect-ratio:.75}
+.pj .rc .blk.lh{aspect-ratio:1.3}
+@media (max-width:720px){
+ .pj{grid-template-columns:1fr}
+ .hero,.about,.wide{grid-template-columns:1fr}
+ .duo{grid-template-columns:1fr;max-width:none;row-gap:24px}.duo .side{display:contents}.duo .side .copy{order:-1;margin:0}.wide .copy{order:-1}.about>.im{order:-1}.duo[style]>div:empty{display:none}
+ .trio,.mold{grid-template-columns:1fr 1fr}
+ .trio .copy,.mold .copy{grid-column:1/-1;grid-row:auto;max-width:none}
+ .trio .sp{display:none}
+ .mold .r2,.mold .r1{grid-row:auto}.mold .c2-4,.mold .c2-3,.mold .c3-4{grid-column:1/-1}.mold .c2{grid-column:1/-1}.mold .c3,.mold .c4{grid-column:auto}
+ .mold .stk{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}
+ .mold .stk figure{width:100%}
+ .duo .side figure{width:100%}
+ header{gap:28px;padding:18px 20px}
+ .pj .rs{flex-wrap:wrap}.pj .rs .im{flex:0 0 calc(50% - 6px)!important;width:auto}.pj .rs .im:only-child{flex-basis:100%!important}
+ .pj .rg,.pj .tiles{grid-template-columns:1fr 1fr}
+ .pj .rs2{grid-template-columns:1fr;gap:12px}
+ .pj .lc .cred,.pj .rc .cred{margin-top:12px;padding-top:0}
+ .hint{margin-top:-24px}
+ .contact.hc{margin-top:56px}
+}
+</style>
+</head>
+<body>
+<header><nav aria-label="Principal">
+<a href="#proyectos" data-v="proyectos">PROYECTOS</a>
+<a href="#sobre-mi" data-v="sobre-mi">SOBRE MÍ</a>
+<a href="#habilidades" data-v="habilidades">HABILIDADES</a>
+</nav></header>
+
+<main>
+<div class="view" id="proyectos">
+ <div class="hero">
+  <div><h1>BIANKA VILCHEZ</h1><p>Portafolio Diseño integral</p><div class="contact hc">Celular: <a href="tel:+56976934846">+569 76934846</a><br>Correo: <a href="mailto:Bianka.vilchez@mail.udp.cl">Bianka.vilchez@mail.udp.cl</a><br>Instagram: <a href="https://instagram.com/biannkka_" target="_blank" rel="noopener">@biannkka_</a></div></div>
+  <div class="im r43 hq"><q>El valor del diseño está en lo que descubrimos y construimos mientras lo hacemos.</q></div>
+ </div>
+
+ <section>
+  <h2>Moda · VM</h2>
+  <div class="duo">
+   <figure class=""><a class="lk" href="#imbrikacion" aria-label="Ver proyecto Imbrikación"><div class="im r23"><span>Imagen</span><img src="imagenes/imbrikacion/home.jpg" alt="Imbrikación" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Imbrikación 2025</figcaption></figure>
+   <div class="side">
+    <p class="copy">La moda se convierte en el eje central para comunicar problemáticas sociales desde una perspectiva latinoamericana y una proyección hacia el futuro. Se explora la materialidad desde su origen, poniendo en valor sus procesos y posibilidades.</p>
+    <figure class=""><a class="lk" href="#abruta" aria-label="Ver proyecto Abruta"><div class="im r45"><span>Imagen</span><img src="imagenes/abruta/home.jpg" alt="Abruta" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Abruta 2025</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="trio">
+   <p class="copy">Proyectos en relación con el retail, la publicidad, el visual merchandising y el estilismo.</p>
+   <figure class=""><a class="lk" href="#lasst" aria-label="Ver proyecto Lásst"><div class="im r34"><span>Imagen</span><img src="imagenes/lasst/home.jpg" alt="Lásst" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>¿Quiénes son las mujeres Lásst? 2024</figcaption></figure>
+   <figure class=""><a class="lk" href="#tres-musas" aria-label="Ver proyecto Tres Musas"><div class="im r34"><span>Imagen</span><img src="imagenes/tres-musas/home.jpg" alt="Tres Musas" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Tres Musas: Revalorización de las tiendas del barrio Meiggs 2025</figcaption></figure>
+   <figure class=""><a class="lk" href="#kathy-van-zeeland" aria-label="Ver proyecto Kathy Van Zeeland y Bozhirings"><div class="im r34"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/home.jpg" alt="Kathy Van Zeeland × Bozhirings" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Revalorizar los bolsos Kathy Van Zeeland mediante la integración de la joyería Bozhirings</figcaption></figure>
+   <div class="sp"></div><div class="sp"></div><div class="sp"></div>
+   <figure class=""><a class="lk" href="#estilismo" aria-label="Ver proyecto Estilismo"><div class="im r34"><span>Imagen</span><img src="imagenes/estilismo/home.jpg" alt="Estilismo" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Estilismo 2026</figcaption></figure>
+  </div>
+ </section>
+
+ <section>
+  <h2>Un siglo de voces juveniles 2026</h2>
+  <div class="wide">
+   <a class="lk" href="#siglo-de-voces" aria-label="Ver proyecto Un siglo de voces juveniles"><div class="im r17"><span>Imagen</span><img src="imagenes/siglo-de-voces/home.jpg" alt="Un siglo de voces juveniles" loading="lazy" decoding="async" onerror="this.remove()"></div></a>
+   <p class="copy">Exposición Un siglo de voces juveniles, una muestra inmersiva e interactiva que recorre la participación de niños, niñas y jóvenes en Chile entre 1907 y 2006. En colaboración con Fundación Momento Ciudadano y el Museo de la Memoria y los Derechos Humanos, utiliza el diseño participativo, la memoria histórica y la tecnología para visibilizar a las juventudes como protagonistas de la transformación social.</p>
+  </div>
+ </section>
+
+ <section>
+  <h2>Interacción digital</h2>
+  <div class="duo">
+   <figure class=""><a class="lk" href="#sonido" aria-label="Ver proyecto 50N1D0"><div class="im r34"><span>Imagen</span><img src="imagenes/sonido/home.jpg" alt="50N1D0" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>50N1D0 2026</figcaption></figure>
+   <div class="side">
+    <p class="copy">Exploración en el área de la interacción digital, con proyectos enfocados en el arte sonoro y el uso del lenguaje de programación C++ para desarrollar experiencias interactivas.</p>
+    <figure class=""><a class="lk" href="#yareta" aria-label="Ver proyecto Yareta"><div class="im r45"><span>Imagen</span><img src="imagenes/yareta/home.jpg" alt="Yareta" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Yareta 2026</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <h2>Diseño industrial</h2>
+  <div class="mold">
+   <p class="copy">Proyectos en relación con los procesos de producción.</p>
+   <div class="stk">
+    <figure class=""><a class="lk" href="#spiro" aria-label="Ver proyecto spiro"><div class="im r34"><span>Imagen</span><img src="imagenes/spiro/home.jpg" alt="spiro" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>spiro 2023</figcaption></figure>
+    <figure class=""><a class="lk" href="#lampara" aria-label="Ver proyecto Lámpara de laminado curvo"><div class="im r34"><span>Imagen</span><img src="imagenes/lampara/home.jpg" alt="Lámpara de laminado curvo" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Lámpara de laminado curvo 2023</figcaption></figure>
+   </div>
+   <figure class="c2 r2"><a class="lk" href="#moldes-tecnica-mixta" aria-label="Ver proyecto Moldes de yeso: corte láser e impresión 3D"><div class="im r34"><span>Imagen</span><img src="imagenes/moldes/home.jpg" alt="Moldes de yeso: corte láser e impresión 3D" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Moldes de yeso: corte láser e impresión 3D 2023-2024</figcaption></figure>
+   <figure class="c2-3 r1"><a class="lk" href="#patrimonios" aria-label="Ver proyecto Día de los patrimonios"><div class="im " style="aspect-ratio:.801"><span>Imagen</span><img src="imagenes/patrimonios/home.jpg" alt="Día de los patrimonios" loading="lazy" decoding="async" onerror="this.remove()"></div></a><figcaption>Día de los patrimonios: juego colectivo 2024</figcaption></figure>
+  </div>
+ </section>
+</div>
+
+<div class="view" id="imbrikacion">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Imbrikación</h1>
+   <p class="copy">El proyecto se desarrolla bajo la premisa “el vestido latinoamericano”, donde se abordó la problemática de justicia racial y social. Plantea que las identidades indígenas, afrodescendientes y mestizas no son aisladas, más bien se influyen mutuamente.</p>
+   <p class="copy">Nos inspiramos en la mujer andina situada en el norte de Chile, en el límite con Perú y Bolivia, dándole valor a este cruce territorial.</p>
+   <p class="copy">Los materiales se eligieron por su vínculo con el territorio y con el oficio: lanas naturales y tintes botánicos, como la cochinilla y la cáscara de cebolla, que reflejan su geografía y su memoria. Con ellos se revaloriza el trabajo artesanal y se reinterpretan técnicas ancestrales desde una mirada contemporánea.</p>
+   <div class="row3">
+    <div class="im"><span>Imagen</span><img src="imagenes/imbrikacion/foto-1.jpg" alt="Imbrikación, fotografía 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/imbrikacion/foto-2.jpg" alt="Imbrikación, fotografía 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/imbrikacion/foto-3.jpg" alt="Imbrikación, fotografía 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="im blk wl"><span>Imagen</span><img src="imagenes/imbrikacion/foto-larga.jpg" alt="Imbrikación, detalle de la falda" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk cr fit"><span>Imagen</span><img src="imagenes/imbrikacion/croquis.jpg" alt="Imbrikación, croquis y bocetos" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  </div>
+  <div class="rc">
+   <div class="im blk pr"><span>Imagen</span><img src="imagenes/imbrikacion/foto-principal.jpg" alt="Imbrikación, fotografía principal" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk pg"><span>Imagen</span><img src="imagenes/imbrikacion/proceso.jpg" alt="Imbrikación, imágenes del proceso" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Karla Salazar<br>Presentado en el Desfile de Diseño Sustentable FIDA 2025</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="estilismo">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj" style="display:block">
+  <div class="lc">
+   <h1>Estilismos realizados</h1>
+  </div>
+ </div>
+ <div class="pj">
+  <div class="lc">
+   <div class="rs mt0 m24">
+    <div class="im" style="flex:0.667;aspect-ratio:0.667"><span>Imagen</span><img src="imagenes/estilismo/w3.jpg" alt="Estilismo western 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.667;aspect-ratio:0.667"><span>Imagen</span><img src="imagenes/estilismo/w2.jpg" alt="Estilismo western 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.500;aspect-ratio:1.500"><span>Imagen</span><img src="imagenes/estilismo/w1.jpg" alt="Estilismo western 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs mt0">
+    <div class="im" style="flex:0.667;aspect-ratio:0.667"><span>Imagen</span><img src="imagenes/estilismo/w4.jpg" alt="Estilismo western 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.667;aspect-ratio:0.667"><span>Imagen</span><img src="imagenes/estilismo/w5.jpg" alt="Estilismo western 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.500;aspect-ratio:1.500"><span>Imagen</span><img src="imagenes/estilismo/w6.jpg" alt="Estilismo western 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk" style="aspect-ratio:.667"><span>Imagen</span><img src="imagenes/estilismo/w7.jpg" alt="Estilismo western, grupo" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Dirección: @badassy.girls<br>Fotografía: @stvrphotos<br>MUA: @sareiras<br>Styling: @anto0tarola y @biannkka_<br>Modelos: @angelsvail, @bbenjadamiano, @matiyiii y @toledo8f<br>Asistencia: @sheila.con.s</p>
+  </div>
+ </div>
+ <div class="pj est2">
+  <div class="lc">
+   <div class="rs mt0 m24">
+    <div class="im" style="flex:0.800;aspect-ratio:0.800"><span>Imagen</span><img src="imagenes/estilismo/p1.jpg" alt="Estilismo pelucas 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.750;aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/estilismo/p2.jpg" alt="Estilismo pelucas 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.750;aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/estilismo/p3.jpg" alt="Estilismo pelucas 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs mt0">
+    <div class="im" style="flex:1.333;aspect-ratio:1.333"><span>Imagen</span><img src="imagenes/estilismo/p4.jpg" alt="Estilismo pelucas 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk" style="aspect-ratio:.75"><span>Imagen</span><img src="imagenes/estilismo/p5.jpg" alt="Estilismo pelucas, detalle" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Fotos: @diegoescap<br>Styling: @biannkka_<br>Asist. Producción: @bs.bernal @276ws<br>Dir. Creativa: @kissesfran @benxo1111<br>Producción: @lafiestavibes<br>Marca colaborativa: @severino.cl</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="abruta">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Abruta</h1>
+   <p class="copy">Abruta parte del desecho y los subproductos de la industria cárnica, una industria que hasta la actualidad es imposible de combatir. El proyecto hace una crítica a esta industria, toma estos subproductos y los revaloriza.</p>
+   <p class="copy">Se desarrolla desde los conceptos de crudeza, armadura y huella, con influencia del brutalismo y cómo se entrelaza con técnicas ancestrales.</p>
+   <p class="copy">Los huesos pasan por un proceso de recolección, limpieza y desinfección. Se declara el color blanco como gesto de honestidad material.</p>
+   <div class="row3">
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/foto-1.jpg" alt="Abruta, fotografía 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/foto-2.jpg" alt="Abruta, fotografía 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/foto-3.jpg" alt="Abruta, detalle del cuero" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="im blk wl"><span>Imagen</span><img src="imagenes/abruta/foto-larga.jpg" alt="Abruta, hueso y alambre" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="pair">
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/detalle-1.jpg" alt="Abruta, detalle de la pieza" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/detalle-2.jpg" alt="Abruta, detrás de escena" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk pr"><span>Imagen</span><img src="imagenes/abruta/foto-principal.jpg" alt="Abruta, fotografía principal" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="tiles">
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/proceso-1.jpg" alt="Abruta, proceso 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/proceso-2.jpg" alt="Abruta, proceso 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/proceso-3.jpg" alt="Abruta, proceso 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/abruta/proceso-4.jpg" alt="Abruta, proceso 4" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <p class="copy cred">Trabajo en conjunto con Carla Álvarez, Yamna Carrión, Victoria Laínez y Antonia Valderrama</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="lasst">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Lásst</h1>
+   <p class="copy">Estrategia de marca para Lásst, marca chilena de indumentaria femenina del Grupo Textil Monarch, con producción 100% nacional. Busca darle autonomía y presencia digital a una marca que muchas clientas confunden con una línea interna de Monarch.</p>
+   <p class="copy">Se delimita el público a mujeres de 20 a 35 años y se proponen tres líneas de producto: Lásst Nubes, In &amp; Chill e Impulsa. Incluye una campaña con QR, “Descubre cómo nació tu prenda”, que muestra la confección local, además de redes sociales y sitio web propios (lasst.cl).</p>
+   <div class="rs">
+    <div class="im" style="flex:1.002;aspect-ratio:1.002"><span>Imagen</span><img src="imagenes/lasst/linea-1.jpg" alt="Líneas In & Chill, Impulsa y Nubes 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.000;aspect-ratio:1.000"><span>Imagen</span><img src="imagenes/lasst/linea-2.jpg" alt="Líneas In & Chill, Impulsa y Nubes 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.000;aspect-ratio:1.000"><span>Imagen</span><img src="imagenes/lasst/linea-3.jpg" alt="Líneas In & Chill, Impulsa y Nubes 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:0.726;aspect-ratio:0.726"><span>Imagen</span><img src="imagenes/lasst/afiche-1.jpg" alt="Campaña QR 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.734;aspect-ratio:0.734"><span>Imagen</span><img src="imagenes/lasst/afiche-2.jpg" alt="Campaña QR 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.734;aspect-ratio:0.734"><span>Imagen</span><img src="imagenes/lasst/afiche-3.jpg" alt="Campaña QR 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.763;aspect-ratio:0.763"><span>Imagen</span><img src="imagenes/lasst/afiche-4.jpg" alt="Campaña QR 4" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:0.497;aspect-ratio:0.497"><span>Imagen</span><img src="imagenes/lasst/post-nubes.jpg" alt="Redes sociales 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.497;aspect-ratio:0.497"><span>Imagen</span><img src="imagenes/lasst/post-impulsa.jpg" alt="Redes sociales 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.497;aspect-ratio:0.497"><span>Imagen</span><img src="imagenes/lasst/post-inchill.jpg" alt="Redes sociales 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.497;aspect-ratio:0.497"><span>Imagen</span><img src="imagenes/lasst/perfil.jpg" alt="Redes sociales 4" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.515;aspect-ratio:0.515"><span>Imagen</span><img src="imagenes/lasst/historia.jpg" alt="Redes sociales 5" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk" style="aspect-ratio:1.793"><span>Imagen</span><img src="imagenes/lasst/web-1.jpg" alt="Sitio lasst.cl, inicio" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.750"><span>Imagen</span><img src="imagenes/lasst/web-2.jpg" alt="Sitio lasst.cl, lo último" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.726"><span>Imagen</span><img src="imagenes/lasst/web-3.jpg" alt="Sitio lasst.cl, In & Chill" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="tres-musas">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Tres Musas</h1>
+   <p class="copy">Proyecto de retail y visual merchandising para Tres Musas, tienda especialista en textiles para el hogar ubicada cerca de la zona Meiggs, donde hay un alto flujo de compra. El análisis detectó una fachada deteriorada, vitrinas repetitivas, un interior saturado con pasillos angostos y señalética sin normar, aunque con un buen lenguaje gráfico de marca.</p>
+   <p class="copy">El objetivo fue revalorizar la tienda y mejorar la experiencia de compra con un rediseño integral: fachada, vitrina, zonificación, señalética y layout interior.</p>
+   <div class="im blk ti"><span>Imagen</span><img src="imagenes/tres-musas/investigacion.jpg" alt="Levantamiento de la tienda: problemas detectados" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk tb"><span>Imagen</span><img src="imagenes/tres-musas/bocetos.jpg" alt="Bocetos a mano de la tienda y su layout" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="tm">
+    <div class="im s"><span>Imagen</span><img src="imagenes/tres-musas/maqueta-1.jpg" alt="Maqueta de la hamaca, vista lateral" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="c2">
+     <div class="im m1"><span>Imagen</span><img src="imagenes/tres-musas/maqueta-2.jpg" alt="Maqueta de la hamaca, vista frontal" loading="lazy" decoding="async" onerror="this.remove()"></div>
+     <div class="im m2"><span>Imagen</span><img src="imagenes/tres-musas/maqueta-3.jpg" alt="Maqueta de la cortina con cojín" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    </div>
+    <div class="im s"><span>Imagen</span><img src="imagenes/tres-musas/maqueta-4.jpg" alt="Maqueta del cartel Avance de temporada" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk tl"><span>Imagen</span><img src="imagenes/tres-musas/lamina.jpg" alt="Lámina del proyecto: render, layout, vista isométrica y vitrina" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Karla Salazar, Constanza Almendras, Natalie Pichún y Vicente Arriagada</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="kathy-van-zeeland">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Kathy Van Zeeland × Bozhirings</h1>
+   <p class="copy">Proyecto de retail y visual merchandising para Bozhirings, marca italiana de anillos-reloj fundada en 2019, que se inspira en los diseños de los bolsos Kathy Van Zeeland, marca fundada en Nueva York en 2004 cuyos diseños ya no se crean y hoy circulan como piezas vintage. Gracias a esta integración, la marca neoyorquina se posiciona en un mercado europeo.</p>
+   <p class="copy">El foco del proyecto es la vitrina, donde se plantea una colaboración entre ambas marcas que remite a la nostalgia y apunta a la aspiracionalidad.</p>
+   <div class="im blk kh"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/foto-principal.jpg" alt="Anillos-reloj Bozhirings sobre un bolso Kathy Van Zeeland" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="row3 kv">
+    <div class="im"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/foto-losa.jpg" alt="Losa de hormigón con anillos-reloj" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/foto-rosa.jpg" alt="Vitrina, versión rosa" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/foto-verde.jpg" alt="Vitrina, versión verde" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk kb"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/vitrina.jpg" alt="Vitrina Kathy Van Zeeland × Bozhirings" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk kd"><span>Imagen</span><img src="imagenes/kathy-van-zeeland/dibujo-tecnico.jpg" alt="Vitrina, vistas frontal, lateral y planta" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Karla Salazar</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="siglo-de-voces">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Un siglo de voces juveniles</h1>
+   <p class="copy">En la exposición fui parte del grupo de gráfica en sala, a cargo del layout, los carteles de cada momento: “Actuar en el mundo”, “Aprender a participar” y “Salir a la calle”; las cédulas con actividades, la línea de tiempo, la animación y la vitrina. El diseño se pensó en función de la interacción, el desplazamiento y el flujo de las personas con cada actividad.</p>
+   <div class="rs">
+    <div class="im" style="flex:0.487;aspect-ratio:0.487"><span>Imagen</span><img src="imagenes/siglo-de-voces/cedula-1.jpg" alt="Cédula de la exposición 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.485;aspect-ratio:0.485"><span>Imagen</span><img src="imagenes/siglo-de-voces/cedula-2.jpg" alt="Cédula de la exposición 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.490;aspect-ratio:0.490"><span>Imagen</span><img src="imagenes/siglo-de-voces/cedula-3.jpg" alt="Cédula de la exposición 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:1.000;aspect-ratio:1.000"><span>Imagen</span><img src="imagenes/siglo-de-voces/panel-1.jpg" alt="Panel de la exposición 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.000;aspect-ratio:1.000"><span>Imagen</span><img src="imagenes/siglo-de-voces/panel-2.jpg" alt="Panel de la exposición 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.000;aspect-ratio:1.000"><span>Imagen</span><img src="imagenes/siglo-de-voces/panel-3.jpg" alt="Panel de la exposición 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:3.267;aspect-ratio:3.267"><span>Imagen</span><img src="imagenes/siglo-de-voces/linea-de-tiempo.jpg" alt="Línea de tiempo de la exposición 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:0.662;aspect-ratio:0.662"><span>Imagen</span><img src="imagenes/siglo-de-voces/render-detalle-13-1.jpg" alt="Render de la sala 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.689;aspect-ratio:0.689"><span>Imagen</span><img src="imagenes/siglo-de-voces/render-detalle-13-2.jpg" alt="Render de la sala 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.752;aspect-ratio:0.752"><span>Imagen</span><img src="imagenes/siglo-de-voces/render-detalle-13-3.jpg" alt="Render de la sala 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.694;aspect-ratio:1.694"><span>Imagen</span><img src="imagenes/siglo-de-voces/render-vista-4.jpg" alt="Render de la sala 4" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk sv"><span>Imagen</span><img src="imagenes/siglo-de-voces/foto-1.jpg" alt="Exposición, línea de tiempo y estructuras" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk sv"><span>Imagen</span><img src="imagenes/siglo-de-voces/foto-2.jpg" alt="Exposición, muro de preguntas y votación" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk sv"><span>Imagen</span><img src="imagenes/siglo-de-voces/foto-3.jpg" alt="Exposición, cédula Selección múltiple" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Anais Marschhausen, Constanza Roa, Amanda Navarrete y Constanza Zuñiga</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="sonido">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>50N1D0</h1>
+   <p class="copy">50N1D0 es un dispositivo sonoro inspirado en el computador Sharp X68000 (1987). Explora cómo evolucionó el sonido de los videojuegos japoneses a medida que cambiaron las capacidades tecnológicas de los computadores.</p>
+   <p class="copy">Reproduce cinco sonidos de distintas épocas, abstraídos pero fieles a sus características técnicas. Se controla con un encoder para seleccionar y reproducir, un potenciómetro para el volumen y un botón de loop, y cinco luces indican el sonido elegido.</p>
+   <p class="copy">Está programado en C++ sobre una Raspberry Pi Pico 2 W, con audio por I2S hacia un amplificador, y se presenta como prototipo funcional en protoboard con carcasa impresa en 3D.</p>
+   <div class="row3">
+    <div class="im"><span>Imagen</span><img src="imagenes/sonido/foto-1.jpg" alt="50N1D0, fotografía 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/sonido/foto-2.jpg" alt="50N1D0, fotografía 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/sonido/foto-3.jpg" alt="50N1D0, fotografía 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk pr"><span>Imagen</span><img src="imagenes/sonido/foto-principal.jpg" alt="50N1D0, dispositivo sonoro" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Dayana Pañitrur y Camila Ramírez</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="yareta">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Yareta</h1>
+   <p class="copy">Yareta es un dispositivo de experimentación sonora que explora cómo se transforma un sonido a través de la intervención humana y tecnológica. Parte de una pregunta: hasta qué punto se puede modificar un sonido antes de que deje de ser reconocible.</p>
+   <p class="copy">Graba sonidos de hasta seis segundos, los edita con ocho efectos y los guarda en una mezcla de 60 segundos, donde cada audio ocupa un lugar al azar y se superpone con los demás. Por eso cada composición es distinta.</p>
+   <p class="copy">Está programado en C++ sobre una Daisy Seed con Daisy Pod. Una pantalla muestra los audios acumulados, dos luces indican la etapa en que está y una tarjeta SD guarda la mezcla.</p>
+   <div class="rs m24">
+    <div class="im" style="flex:0.750;aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/yareta/proc-1.jpg" alt="Yareta, piezas y componentes 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.750;aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/yareta/proc-2.jpg" alt="Yareta, piezas y componentes 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.750;aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/yareta/proc-3.jpg" alt="Yareta, piezas y componentes 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs">
+    <div class="im" style="flex:1.333;aspect-ratio:1.333"><span>Imagen</span><img src="imagenes/yareta/ensamble-1.jpg" alt="Yareta ensamblado 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk" style="aspect-ratio:0.750"><span>Imagen</span><img src="imagenes/yareta/ensamble-2.jpg" alt="Yareta ensamblado junto al amplificador" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.333"><span>Imagen</span><img src="imagenes/yareta/detalle.jpg" alt="Yareta, detalle del parlante y controles" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.333"><span>Imagen</span><img src="imagenes/yareta/microfono.jpg" alt="Yareta, micrófono" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Dayana Pañitrur y Camila Ramírez</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="patrimonios">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Día de los patrimonios: juego colectivo</h1>
+   <p class="copy">Regalo pensado para acompañar los estímulos visuales del Día de los Patrimonios, festividad que cada última semana de mayo conecta a las personas con su historia e identidad. Busca que adultos y niñeces vayan en una misma sintonía, a través de una actividad colectiva.</p>
+   <p class="copy">El tono sepia remite a las fotografías antiguas y transmite nostalgia. Se diseñó un visor que se lleva colgado de un hilo y permite mirar los lugares patrimoniales como en una imagen del pasado.</p>
+   <p class="copy">Se incluye un pastel de choclo dulce, donde el maíz es el elemento patrimonial de la Región Metropolitana.</p>
+   <div class="rs g24 m24">
+    <div class="im" style="flex:0.801;aspect-ratio:0.801"><span>Imagen</span><img src="imagenes/patrimonios/portada-pdf.jpg" alt="Lámina del proyecto 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.800;aspect-ratio:0.800"><span>Imagen</span><img src="imagenes/patrimonios/visor.jpg" alt="Lámina del proyecto 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs g0 m24">
+    <div class="im" style="flex:1.410;aspect-ratio:1.410"><span>Imagen</span><img src="imagenes/patrimonios/plaza-1.jpg" alt="Uso del visor en la plaza 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:1.354;aspect-ratio:1.354"><span>Imagen</span><img src="imagenes/patrimonios/plaza-2.jpg" alt="Uso del visor en la plaza 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="rs g24">
+    <div class="im" style="flex:0.644;aspect-ratio:0.644"><span>Imagen</span><img src="imagenes/patrimonios/historica-1.jpg" alt="Fotografía histórica 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im" style="flex:0.655;aspect-ratio:0.655"><span>Imagen</span><img src="imagenes/patrimonios/historica-2.jpg" alt="Fotografía histórica 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc sv-col">
+   <div class="im blk" style="aspect-ratio:1.777"><span>Imagen</span><img src="imagenes/patrimonios/foto-1.jpg" alt="Prototipos del visor" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.777"><span>Imagen</span><img src="imagenes/patrimonios/foto-2.jpg" alt="Visor y laminar comestible" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.777"><span>Imagen</span><img src="imagenes/patrimonios/foto-3.jpg" alt="Visor sepia frente a un edificio patrimonial" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk" style="aspect-ratio:1.876"><span>Imagen</span><img src="imagenes/patrimonios/renders.jpg" alt="Renders del visor" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Yamna Carrión</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="spiro">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>spiro</h1>
+   <p class="copy">Tomando uno de los juegos típicos chilenos, se propone generar una experiencia visual. Para esto se creó un trompo que, al girar, va generando visuales.</p>
+   <p class="copy">Cuenta con tres secciones para tres discos intercambiables, pensado para una experiencia individual o compartida.</p>
+   <p class="copy">Se trabajó con corte y grabado láser para las piezas intercambiables y con un torno de madera para la base. Se considera importante la unión de las nuevas tecnologías con la tradicionalidad y el trabajo manual del trompo.</p>
+   <div class="row3">
+    <div class="im"><span>Imagen</span><img src="imagenes/spiro/foto-1.jpg" alt="spiro, fotografía 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/spiro/foto-2.jpg" alt="spiro, fotografía 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/spiro/foto-3.jpg" alt="spiro, fotografía 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="im blk sg"><span>Imagen</span><img src="imagenes/spiro/foto-grande.jpg" alt="spiro armado" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  </div>
+  <div class="rc">
+   <div class="im blk sp"><span>Imagen</span><img src="imagenes/spiro/foto-piezas.jpg" alt="spiro, piezas intercambiables" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <p class="copy cred">Trabajo en conjunto con Rodrigo Caviedes</p>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="moldes-tecnica-mixta">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Moldes de yeso: corte láser e impresión 3D</h1>
+   <p class="copy">Molde que combina tecnologías de traspaso lento, como corte láser e impresión 3D, desarrollado en Rhino 9, Grasshopper y AutoCAD.</p>
+   <p class="copy">El proceso partió con croquis a mano para explorar la forma antes de digitalizarla. Con el modelo digital se diseñó un molde 3D, dividido en piezas que se imprimieron y ensamblaron. Con el molde listo se hizo el vaciado en yeso y se obtuvo la pieza de diseño.</p>
+   <div class="row3 mg">
+    <div class="im"><span>Imagen</span><img src="imagenes/moldes/foto-1.jpg" alt="Pieza de yeso con base en arcos" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im lm"><span>Imagen</span><img src="imagenes/moldes/lamina-1.jpg" alt="Lámina 1: volumetría, elevaciones y componentes" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im lm"><span>Imagen</span><img src="imagenes/moldes/lamina-2.jpg" alt="Lámina 2: plano de corte láser" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im"><span>Imagen</span><img src="imagenes/moldes/foto-2.jpg" alt="Pieza de yeso tipo engranaje" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im lm"><span>Imagen</span><img src="imagenes/moldes/lamina-3.jpg" alt="Lámina macetero 1: despiece" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im lm"><span>Imagen</span><img src="imagenes/moldes/lamina-4.jpg" alt="Lámina macetero 2: planta y corte" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk mc"><span>Imagen</span><img src="imagenes/moldes/composicion.jpg" alt="Moldes y piezas de yeso" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk mp"><span>Imagen</span><img src="imagenes/moldes/foto-grande.jpg" alt="Pieza de yeso con base en arcos" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="lampara">
+ <a class="back" href="#proyectos">← VOLVER A PROYECTOS</a>
+ <div class="pj">
+  <div class="lc">
+   <h1>Lámpara de laminado curvo</h1>
+   <p class="copy">Lámpara de madera con laminado curvo, hecha en terciado de 3 mm.</p>
+   <p class="copy">La forma se construyó con listones laminados, sumando capas hasta lograr el volumen. Al terminar el armado se instaló el cableado y la ampolleta, y la lámpara quedó funcionando.</p>
+   <div class="row3 l">
+    <div class="im "><span>Imagen</span><img src="imagenes/lampara/foto-1.jpg" alt="Lámpara, fotografía 1" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/lampara/foto-2.jpg" alt="Lámpara, fotografía 2" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/lampara/foto-3.jpg" alt="Lámpara, fotografía 3" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+   <div class="row3 l2">
+    <div class="im "><span>Imagen</span><img src="imagenes/lampara/foto-4.jpg" alt="Lámpara, fotografía 4" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div class="im "><span>Imagen</span><img src="imagenes/lampara/foto-5.jpg" alt="Lámpara, fotografía 5" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   </div>
+  </div>
+  <div class="rc">
+   <div class="im blk lp"><span>Imagen</span><img src="imagenes/lampara/foto-principal.jpg" alt="Lámpara, fotografía principal" loading="lazy" decoding="async" onerror="this.remove()"></div>
+   <div class="im blk lh"><span>Imagen</span><img src="imagenes/lampara/foto-horizontal.jpg" alt="Lámpara, fotografía horizontal" loading="lazy" decoding="async" onerror="this.remove()"></div>
+  </div>
+ </div>
+</div>
+
+<div class="view" id="sobre-mi">
+ <div class="about">
+  <div>
+   <p>Soy Bianka, estudiante de diseño. Mi interés por el diseño nace de las posibilidades que ofrece para conectar distintas disciplinas, conocimientos y formas de crear. Me interesa desarrollar una mirada integral, que me permita transitar entre diferentes áreas y encontrar nuevas maneras de abordar cada proyecto.</p>
+   <p>Mi trabajo se mueve entre la conceptualización y el desarrollo de proyectos, la comunicación visual y la investigación. Me gusta incorporar distintas herramientas y conocimientos, entendiendo cada proceso como una oportunidad para ampliar mis formas de pensar y hacer diseño.</p>
+   <p>También disfruto compartir lo que sé y aprender de otras personas. Mi experiencia como ayudante universitaria ha sido una parte importante de mi formación, permitiéndome desarrollar habilidades de comunicación, acompañamiento y trabajo colaborativo. Creo en la enseñanza como un espacio de intercambio, donde los conocimientos se comparten y construyen entre pares.</p>
+   <div class="contact">
+    <h2>CONTACTO</h2>
+    Celular: <a href="tel:+56976934846">+569 76934846</a><br>
+    Correo: <a href="mailto:Bianka.vilchez@mail.udp.cl">Bianka.vilchez@mail.udp.cl</a><br>
+    Instagram: <a href="https://instagram.com/biannkka_" target="_blank" rel="noopener">@biannkka_</a>
+   </div>
+  </div>
+  <div class="im" style="aspect-ratio:1.5"><span>Imagen</span><img src="imagenes/sobre-mi/foto.jpg" alt="Bianka Vilchez" loading="lazy" decoding="async" onerror="this.remove()"></div>
+ </div>
+</div>
+
+<div class="view" id="habilidades">
+ <div class="skills">
+  <div><h3>Diseño gráfico y comunicación visual</h3><ul><li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>Adobe InDesign</li><li>Canva</li></ul></div>
+  <div><h3>Modelado y dibujo técnico</h3><ul><li>Rhinoceros 9</li><li>AutoCAD</li></ul></div>
+  <div><h3>Edición audiovisual</h3><ul><li>Adobe After Effects</li><li>CapCut</li></ul></div>
+  <div><h3>Programación y electrónica</h3><ul><li>p5.js</li><li>Visual Studio Code</li><li>Lenguaje C++</li><li>KiCad</li><li>Arduino</li></ul></div>
+ </div>
+</div>
+</main>
+
+<input type="file" id="pick" accept="image/*" hidden>
+<script>
+(function(){
+ (function(){document.querySelectorAll('p,figcaption,.cred').forEach(function(e){if(e.children.length&&!e.querySelector('br'))return;var n=[].slice.call(e.childNodes);n.forEach(function(t){if(t.nodeType!==3)return;var v=t.nodeValue,m=v.match(/^([\s\S]*\S)\s+(\S+\s*)$/);if(m&&(m[1].match(/\s/g)||[]).length>=2&&(!t.nextSibling||t.nextSibling.nodeName==='BR'||t.nextSibling.nodeType!==1)){var h=m[1],tl=m[2],m2=h.match(/^([\s\S]*\S)\s+(\S+)$/);if(tl.length<=5&&m2&&(m2[1].match(/\s/g)||[]).length>=1){h=m2[1];tl=m2[2]+' '+tl}t.nodeValue=h+' '+tl}})})})();
+ var det=['imbrikacion','abruta','lasst','tres-musas','kathy-van-zeeland','siglo-de-voces','sonido','yareta','patrimonios','estilismo','spiro','moldes-tecnica-mixta','lampara'];
+ var views=['proyectos','sobre-mi','habilidades'].concat(det),links=document.querySelectorAll('nav a'),prev='',saved=0;
+ function show(){
+  var h=(location.hash||'').slice(1);if(views.indexOf(h)<0)h='proyectos';
+  views.forEach(function(v){document.getElementById(v).classList.toggle('on',v===h)});
+  links.forEach(function(a){if(a.dataset.v===(det.indexOf(h)>-1?'proyectos':h))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  window.scrollTo(0,(h==='proyectos'&&det.indexOf(prev)>-1)?saved:0);prev=h;
+ }
+ document.addEventListener('click',function(e){var l=e.target.closest('.lk');if(l)saved=window.scrollY});window.addEventListener('hashchange',show);show();
+ var pick=document.getElementById('pick'),target=null;
+ document.addEventListener('click',function(e){var b=e.target.closest('.ph,.im');if(!b)return;var l=b.closest('.lk');if(l){if(!e.shiftKey)return;e.preventDefault();}target=b;pick.value='';pick.click()});
+ pick.addEventListener('change',function(){
+  var f=pick.files&&pick.files[0];if(!f||!target)return;
+  var img=target.querySelector('img')||document.createElement('img');
+  img.alt='';img.src=URL.createObjectURL(f);target.appendChild(img);
+  var s=target.querySelector('span');if(s)s.style.display='none';
+ });
+
+ var COVERS={};
+ var boxes=[].slice.call(document.querySelectorAll('#proyectos .lk .im')).filter(function(b){return b.querySelector('img')}),cur={},edit=false,panel=null,ta=null;
+ function slug(b){return b.closest('.lk').getAttribute('href').slice(1)}
+ function put(b){var i=b.querySelector('img'),c=cur[slug(b)];i.style.objectPosition=c.x+'% '+c.y+'%';i.style.transformOrigin=c.x+'% '+c.y+'%';i.style.transform=c.z>1?'scale('+c.z+')':''}
+ function reset(){boxes.forEach(function(b){var c=COVERS[slug(b)];cur[slug(b)]=c?{x:c.x,y:c.y,z:c.z}:{x:50,y:50,z:1};put(b)})}
+ function out(){var o={};boxes.forEach(function(b){var c=cur[slug(b)];if(c.x!==50||c.y!==50||c.z!==1)o[slug(b)]={x:Math.round(c.x*10)/10,y:Math.round(c.y*10)/10,z:Math.round(c.z*100)/100}});if(ta)ta.value=JSON.stringify(o);try{localStorage.setItem('bv-covers',JSON.stringify(o))}catch(e){}return JSON.stringify(o)}
+ function setEdit(on){
+  edit=on;
+  if(on){
+   try{var st=JSON.parse(localStorage.getItem('bv-covers')||'{}');boxes.forEach(function(b){var c=st[slug(b)];if(c){cur[slug(b)]=c;put(b)}})}catch(e){}
+   panel=document.createElement('div');panel.style.cssText='position:fixed;left:16px;bottom:16px;z-index:50;background:#fff;border:1px solid #000;padding:12px 14px;font:11px/1.5 Sora,sans-serif;max-width:300px';
+   panel.innerHTML='<b>Modo edición</b><br>Arrastra una portada para moverla, usa la rueda del mouse para acercar y doble clic para restablecerla.<br><textarea readonly rows="3" style="width:100%;margin:8px 0;font:10px monospace"></textarea><button type="button" data-a="copy" style="font:inherit;padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer">Copiar valores</button> <button type="button" data-a="exit" style="font:inherit;padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer">Salir</button>';
+   document.body.appendChild(panel);ta=panel.querySelector('textarea');out();
+   boxes.forEach(function(b){b.style.outline='1px dashed #000';b.style.outlineOffset='-1px';b.style.cursor='grab';b.style.touchAction='none'});
+  }else{
+   if(panel)panel.remove();panel=null;ta=null;
+   boxes.forEach(function(b){b.style.outline='';b.style.cursor='';b.style.touchAction=''});reset();
+  }
+ }
+ reset();
+ document.addEventListener('click',function(e){if(edit&&e.target.closest('#proyectos .lk')){e.preventDefault();e.stopImmediatePropagation()}},true);
+ document.addEventListener('click',function(e){var a=e.target.closest('[data-a]');if(!a||!panel)return;if(a.dataset.a==='exit')setEdit(false);else{var v=out();ta.select();try{navigator.clipboard.writeText(v)}catch(x){document.execCommand('copy')}a.textContent='Copiado'}});
+ document.addEventListener('keydown',function(e){if((e.key==='e'||e.key==='E')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA/.test((e.target.tagName||''))&&document.getElementById('proyectos').classList.contains('on'))setEdit(!edit)});
+ boxes.forEach(function(b){
+  var d=null;
+  b.addEventListener('pointerdown',function(e){if(!edit)return;var c=cur[slug(b)];d={x:e.clientX,y:e.clientY,c:{x:c.x,y:c.y,z:c.z}};b.setPointerCapture(e.pointerId);b.style.cursor='grabbing'});
+  b.addEventListener('pointermove',function(e){if(!edit||!d)return;var i=b.querySelector('img'),W=b.clientWidth,H=b.clientHeight,nw=i.naturalWidth||W,nh=i.naturalHeight||H,k=Math.max(W/nw,H/nh),z=d.c.z,sx=(z-1)*W+z*(nw*k-W),sy=(z-1)*H+z*(nh*k-H),c=cur[slug(b)];
+   if(sx>1)c.x=Math.max(0,Math.min(100,d.c.x-(e.clientX-d.x)/sx*100));if(sy>1)c.y=Math.max(0,Math.min(100,d.c.y-(e.clientY-d.y)/sy*100));put(b);out()});
+  b.addEventListener('pointerup',function(){d=null;if(edit)b.style.cursor='grab'});
+  b.addEventListener('wheel',function(e){if(!edit)return;e.preventDefault();var c=cur[slug(b)];c.z=Math.max(1,Math.min(4,c.z*(e.deltaY<0?1.06:1/1.06)));put(b);out()},{passive:false});
+  b.addEventListener('dblclick',function(){if(!edit)return;cur[slug(b)]={x:50,y:50,z:1};put(b);out()});
+ });
+ if(/[?&]editar/.test(location.search)||location.hash==='#editar')setEdit(true);
+})();
+</script>
+</body>
+</html>
